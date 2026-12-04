@@ -1,4 +1,4 @@
-<a href="https://valorbrain.com.br/en/">
+<a href="https://valorbrain.si/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ValorBrain/.github/main/profile/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ValorBrain/.github/main/profile/banner-light.svg">
@@ -8,7 +8,7 @@
 
 **Shared memory for people and AI agents.** When the person, the agent or the model changes, the work keeps going: decisions, rules and handoffs are captured in the flow and handed to whoever comes next, with source, permission, version and history.
 
-[Website](https://valorbrain.com.br/en/) · [Docs](https://docs.valorbrain.com.br/en/docs) · [Quickstart](https://docs.valorbrain.com.br/en/docs/quickstart) · [Benchmarks](https://valorbrain.com.br/en/benchmarks/) · [Pricing](https://valorbrain.com.br/en/pricing) · [Português](https://valorbrain.com.br/) · [Español](https://valorbrain.com.br/es/)
+[Website](https://valorbrain.si/) · [Docs](https://docs.valorbrain.com.br/en/docs) · [Quickstart](https://docs.valorbrain.com.br/en/docs/quickstart) · [Benchmarks](https://valorbrain.si/benchmarks/) · [Pricing](https://valorbrain.si/pricing/) · [Português](https://valorbrain.com.br/) · [Español](https://valorbrain.com.br/es/)
 
 ### Start in one command
 
@@ -40,7 +40,7 @@ Hosted with documents and vectors in Brazil (LGPD) and isolation between custome
 | LoCoMo | per-session recall@10 | **96.58%** (1918/1986) | 10 random sessions score 42.25% · run 2026-07-29 |
 | BEAM-100K | judge average | **75.5%** (binary 80.8%) | reader GLM-5.3 Flash at effort=max (benchmark configuration, not the product default), judge GLM-5.2, 400 questions · run 2026-08-23 |
 
-Internal benchmarks, not peer-reviewed. Every configuration, and what the scores don't measure, is on [valorbrain.com.br/en/benchmarks](https://valorbrain.com.br/en/benchmarks/). The BEAM runs are reproducible from [valorbrain-amb](https://github.com/ValorBrain/valorbrain-amb).
+Internal benchmarks, not peer-reviewed. Every configuration, and what the scores don't measure, is on [valorbrain.si/benchmarks](https://valorbrain.si/benchmarks/). The BEAM runs are reproducible from [valorbrain-amb](https://github.com/ValorBrain/valorbrain-amb).
 
 ### Open source here
 
