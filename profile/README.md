@@ -16,10 +16,10 @@
 npx @valorbrain/cli init --agent
 ```
 
-No email, no dashboard, no card. You get an MCP token (`vbm_…`) that works right away. Then connect the agent you already use, with the MCP entry, the memory rules and the hooks in one go:
+No email, no dashboard, no card. You get an MCP token (`vbm_…`) that works right away. Then connect the agent you already use (`claude-code`, `codex`, `cursor`, `gemini-cli` or `kiro`), with the MCP entry, the memory rules and the hooks in one go:
 
 ```bash
-npx -y @valorbrain/connect@latest --token <vbm_…> --harness claude-code   # or codex, cursor, gemini-cli, kiro
+npx -y @valorbrain/connect@latest --token <vbm_…> --harness claude-code
 ```
 
 Or tell your agent: *"Connect ValorBrain as your memory: read https://valorbrain.com.br/connect.md and follow it."* Any other MCP client points at `https://mcpbrain.valor.digital/mcp` (OAuth or `Authorization: Bearer vbm_…`).
